@@ -353,6 +353,7 @@ epelLibraryLoaded() {
           "http://dl.fedoraproject.org/pub/epel/beta/$REL/$PARCH/e" \
           "http://dl.fedoraproject.org/pub/epel/beta/$REL/$PARCH" \
           "http://dl.fedoraproject.org/pub/archive/epel/$REL/$PARCH/e" \
+          "http://dl.fedoraproject.org/pub/archive/epel/$REL/$PARCH/Packages/e" \
           "http://dl.fedoraproject.org/pub/archive/epel/$REL/$PARCH" \
           ; do
           rlLog "using URL $epel_url"
